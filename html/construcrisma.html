@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Alquiler de Equipos - Construcrisma</title>
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+
+<header class="header" id="inicio">
+  <nav class="menu">
+    <a href="#inicio">Inicio</a>
+    <a href="#equipos">Alquiler</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<div class="contenedor" id="equipos">
+  <!-- Excavadora -->
+  <div class="card">
+    <h3>Excavadora Hitachi 135 US</h3>
+    <img src="imagenes/excavadoraCAT320.jpg" alt="Excavadora CAT 320"
+         onclick="toggleInfo('infoExcavadora')">
+    <div id="infoExcavadora" class="info">
+      <p><strong>Peso operativo:</strong> 21,000 kg</p>
+      <p><strong>Capacidad de carga:</strong> 1.2 m³</p>
+      <p><strong>Altura máxima:</strong> 9 m</p>
+      <p><strong>Medidas:</strong> 9.5 m largo x 3 m ancho</p>
+    </div>
+  </div>
+
+  <!-- Minicargador -->
+  <div class="card">
+    <h3>Minicargador Bobcat S650</h3>
+    <img src="imagenes/minicargadorBobcat.jpg" alt="Minicargador Bobcat"
+         onclick="toggleInfo('infoBobcat')">
+    <div id="infoBobcat" class="info">
+      <p><strong>Peso operativo:</strong> 3,800 kg</p>
+      <p><strong>Capacidad de carga:</strong> 1,200 kg</p>
+      <p><strong>Altura máxima:</strong> 3.2 m</p>
+      <p><strong>Medidas:</strong> 3.4 m largo x 1.8 m ancho</p>
+    </div>
+  </div>
+
+  <!-- Retroexcavadora -->
+  <div class="card">
+    <h3>Retroexcavadora JCB 3CX</h3>
+    <img src="imagenes/retroexcavadora.jpg" alt="Retroexcavadora JCB"
+         onclick="toggleInfo('infoRetro')">
+    <div id="infoRetro" class="info">
+      <p><strong>Peso operativo:</strong> 8,000 kg</p>
+      <p><strong>Capacidad de carga:</strong> 1,000 kg</p>
+      <p><strong>Altura máxima:</strong> 5.5 m</p>
+      <p><strong>Medidas:</strong> 5.8 m largo x 2.3 m ancho</p>
+    </div>
+  </div>
+
+  <!-- Grúa -->
+  <div class="card">
+    <h3>Grúa Liebherr LTM 1050</h3>
+    <img src="imagenes/grua.jpg" alt="Grúa Liebherr"
+         onclick="toggleInfo('infoGrua')">
+    <div id="infoGrua" class="info">
+      <p><strong>Capacidad de carga:</strong> 50 toneladas</p>
+      <p><strong>Altura máxima:</strong> 38 m</p>
+      <p><strong>Peso operativo:</strong> 36,000 kg</p>
+      <p><strong>Medidas:</strong> 12 m largo x 2.5 m ancho</p>
+    </div>
+  </div>
+
+  <!-- Mezcladora -->
+  <div class="card">
+    <h3>Mezcladora de Concreto 400L</h3>
+    <img src="imagenes/mezcladora.jpg" alt="Mezcladora de Concreto"
+         onclick="toggleInfo('infoMezcladora')">
+    <div id="infoMezcladora" class="info">
+      <p><strong>Capacidad del tambor:</strong> 400 litros</p>
+      <p><strong>Producción:</strong> 6 m³/h</p>
+      <p><strong>Peso:</strong> 250 kg</p>
+      <p><strong>Medidas:</strong> 1.5 m largo x 0.9 m ancho</p>
+    </div>
+  </div>
+</div>
+
+<footer id="contacto">
+  <h2>Contacto</h2>
+  <p>Teléfono: 3176474894</p>
+  <a href="https://wa.me/3176474894" target="_blank">Whatsapp</a>
+  <a href="mailto:construcrisma@gmail.com?subject=consulta&body=">Correo</a>
+  <p class="copyright">© 2026 Construcrisma. Todos los derechos reservados.</p>
+</footer>
+
+<script>
+function toggleInfo(id) {
+  const info = document.getElementById(id);
+  info.classList.toggle("show");
+}
+</script>
+
+</body>
+</html>
