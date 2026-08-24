@@ -84,3 +84,185 @@ body { font-family: Arial, sans-serif; margin: 0; padding: 0; background:#f9f9f9
         width: 90%; /* tarjetas ocupan casi todo el ancho */
       }
     }
+    /* Estilos generales */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f4f4f4;
+}
+
+header, footer {
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;;
+}
+
+h1 {
+  color: #e60000; /* rojo corporativo */
+}
+
+nav a {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* Categorías y modelos */
+.categoria h2 {
+  cursor: pointer;
+  background: #e60000;
+  color: #fff;
+  text-align: center;
+  padding: 0.5rem;
+  border-radius: 5px;
+  margin: 1rem 0;
+}
+.categoria h2:hover {
+  background: #060000;
+}
+
+.listaCategorias{
+  display: block;
+  margin-left: 1rem;
+}
+.listaModelos {
+  display: none;
+   margin: 10px 0;
+  padding: 10px;
+  background-color: #111;
+  border-radius: 6px;
+}
+
+/* Tarjetas */
+.card {
+  background-color: #fff;
+  border: 2px solid #e60000;
+  border-radius: 8px;
+  margin: 1rem;
+  padding: 1rem;
+  width: 300px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+/* Botón Cotizar */
+.cotizar {
+  display: block;
+  margin-top: 10px;
+  background: #000;
+  color: #fff;
+  text-align: center;
+  padding: 0.5rem;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* Diseño responsivo */
+@media (max-width: 768px) {
+  .card {
+    width: 90%;
+  }
+}
+/* Sección de inicio */
+.inicio {
+  background-color: #f4f4f4;
+  padding: 2rem;
+  text-align: center;
+}
+
+.inicio h2 {
+  color: #e60000; /* rojo corporativo */
+  margin-bottom: 1rem;
+}
+
+.inicio p {
+  font-size: 1.2rem;
+  color: #333;
+  max-width: 800px;
+  margin: 0 auto 2rem auto;
+}
+
+.portada {
+  max-width: 100%;
+  height: auto;
+  border: 3px solid #e60000;
+  border-radius: 8px;
+}
+/* Estilos generales del menú */
+nav {
+  margin-top: 0.5rem;
+  text-align: center;
+}
+
+nav a {
+  color: #fff;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+  background-color: #e60000; /* rojo corporativo */
+}
+
+/* Página activa */
+nav a.active {
+  background-color: #e60000;
+  color: #fff;
+}
+/* Header fijo */
+header {
+  position: fixed;       /* lo mantiene fijo arriba */
+  top: 0;                /* pegado al borde superior */
+  left: 0;
+  width: 100%;           /* ocupa todo el ancho */
+  background-color: #000; /* negro corporativo */
+  color: #fff;
+  padding: 1rem 0;
+  z-index: 1000;         /* asegura que quede encima del contenido */
+}
+
+/* Ajuste para que el contenido no quede tapado por el header */
+body {
+  margin: 0;
+  padding-top: 190px;     /* espacio equivalente a la altura del header */
+}
+
+/* Menú de navegación */
+nav {
+  text-align: center;
+}
+
+nav a {
+  color: #fff;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+  background-color: #e60000; /* rojo corporativo */
+}
+
+/* Página activa */
+nav a.active {
+  background-color: #e60000;
+  color: #fff;
+}
+

@@ -2,87 +2,231 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <title>Alquiler de Equipos - Construcrisma</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Construcrisma</title>
   <link rel="stylesheet" href="../css/estilos.css">
 </head>
 <body>
+  <!-- Header con menú -->
+  <header>
+    <h1>Catálogo de Equipos</h1>
+    <nav>
+      <a href="inicio.html">Inicio</a>
+      <a onclick="toggleMenu('listaCategorias')">Alquiler</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+  <!-- Contenido principal -->
+  <main id="alquiler">
+    <div id="listaCategorias" class="listaCategorias">
 
-<header class="header" id="inicio">
-  <nav class="menu">
-    <a href="#inicio">Inicio</a>
-    <a href="#equipos">Alquiler</a>
-    <a href="#contacto">Contacto</a>
-  </nav>
-</header>
+      <!-- Excavadoras -->
+      <div class="categoria">
+        <h2 onclick="toggleMenu('excavadoras')">Excavadoras</h2>
+        <div id="excavadoras" class="listaModelos">
+          <div class="card">
+            <h3>Hitachi 135 US</h3>
+            <img src="../img/" alt="Excavadora Hitachi 135 US">
+            <p><strong>Peso operativo</strong>: 13,400 a 14900 kg</p>
+            <p><strong>largo de brazo"balancin"</strong>: 2.52m</p>
+            <p><strong>profundidad maxima de excavacion</strong>:5.97 metros</p>
+            <p><strong>Altura maxima de corte</strong>: 9.29 metros </p>
+            <p><strong>altura maxima de descarga</strong>: 6.87 metros </p>
+            <p><strong>capacidad valde</strong>: 0.60 -0.80 m³ </p>
+            <p><strong>Ancho total del equipo</strong>: 2.59 metros </p>
+            <p><strong>Altura de transporte</strong>: 2.59 metros</p>
 
-<div class="contenedor" id="equipos">
-  <!-- Excavadora -->
-  <div class="card">
-    <h3>Excavadora Hitachi 135 US</h3>
-    <img src="imagenes/excavadoraCAT320.jpg" alt="Excavadora CAT 320"
-         onclick="toggleInfo('infoExcavadora')">
-    <div id="infoExcavadora" class="info">
-      <p><strong>Peso operativo:</strong> 21,000 kg</p>
-      <p><strong>Capacidad de carga:</strong> 1.2 m³</p>
-      <p><strong>Altura máxima:</strong> 9 m</p>
-      <p><strong>Medidas:</strong> 9.5 m largo x 3 m ancho</p>
+            <a href="https://wa.me/3176474894" target="_blank" class="cotizar">Cotizar</a>
+          </div>
+          <div class="card">
+            <h3>Caterpillar 306</h3>
+            <img src="imagenes/cat306.jpg" alt="Excavadora Caterpillar 306">
+            <p><strong>Peso operativo</strong>: 5,795 kg</p>
+            <p><strong>Ancho del equipo</strong>: 1.95 metros</p>
+            <p><strong>capacidad valde</strong>: 0.22m³
+            <p><strong>Altura de transporte</strong>: 2.54 metros</p>
+            <p><strong>largo de brazo</strong>:1.58 metros</p>
+            <p><strong>Profundidad Maxima de excavacion</strong>:3.87 metros</p>
+            <p><strong>Altura maxima de excavacion</strong>:5.53 metros</p>
+            <p><strong>Altura maxima de descarga</strong>:3.90 metros</p>
+
+            <a href="https://wa.me/3176474894" target="_blank" class="cotizar">Cotizar</a>
+          </div>
+  
+        </div>
+      </div>
+
+      <!-- Minicargadores -->
+      <div class="categoria">
+        <h2 onclick="toggleMenu('minicargadores')">Minicargadores</h2>
+        <div id="minicargadores" class="listaModelos">
+          <div class="card">
+            <h3>Caterpillar 236B</h3>
+            <img src="imagenes/bobcat650.jpg" alt="Minicargador Caterpillar 236B">
+             <p><strong>Capacidad de carga</strong>: 884 kg</p>
+            <p><strong>Peso operativo</strong>: 3,178 kg </p>
+            <p><strong>Carga limite de equilibrio</strong>: 1769 kg</p>
+            <p><strong>Fuerza de desprendimiento</strong>: 18.2 kN</p>
+            <p><strong>Velocidad maxima de desplazamiento</strong>: 12.1 km/h</p>
+            <h4>Dimenciones del equipo</h4>
+            <p><strong>Longitud con valde</strong>: 3.51m</p>
+            <p><strong>Longitud sin valde</strong>: 2.80m</p>
+            <p><strong>Ancho sobre neumaticos</strong>: 1.67m</p>
+            <p><strong>Altura</strong>: 2.09m</p>
+            <p><strong>Maxima elevacion</strong>: 3.10m </p>
+            <p><strong>Altura maxima de descarga</strong>: 2.24m</p>
+            <a href="https://wa.me/3176474894" target="_blank" class="cotizar">Cotizar</a>
+          </div>
+          <div class="card">
+            <h3>Caterpillar 246B</h3>
+            <img src="imagenes/cat246d.jpg" alt="Minicargador Caterpillar 246B">
+            <h4>Especificaciones de operacion y carga</h4>
+            <p><strong>Capacidad de carga</strong>: 907 kg</p>
+            <p><strong>Peso operativo</strong>: 3239 kg </p>
+            <p><strong>Carga limite de equilibrio</strong>: 1814 kg</p>
+            <p><strong>Fuerza de desprendimiento</strong>: 21.8 kN</p>
+            <p><strong>Velocidad maxima de desplazamiento</strong>: 12.5 km/h</p>
+            <h4>Dimenciones del equipo</h4>
+            <p><strong>Longitud con valde</strong>: 3.51m</p>
+            <p><strong>Longitud sin valde</strong>: 2.80m</p>
+            <p><strong>Ancho sobre neumaticos</strong>: 1.67m</p>
+            <p><strong>Altura</strong>: 2.09m</p>
+            <p><strong>Maxima elevacion</strong>: 3.10m </p>
+            <p><strong>Altura maxima de descarga</strong>: 2.39m</p>
+            
+
+            <a href="https://wa.me/3176474894" target="_blank" class="cotizar">Cotizar</a>
+          </div>
+          <div class="card">
+            <h3>JCB 225</h3>
+            <img src="imagenes/jcb270.jpg" alt="Minicargador JCB 225">
+            <p><strong>Capacidad de carga</strong>: 1,021 kg</p>
+            <p><strong>Peso operativo</strong>: 3,611 kg </p>
+            <p><strong>Carga limite de equilibrio</strong>: 2,042 kg</p>
+            <p><strong>capacidad m³de valde </strong>: 0,47m³</p>
+            <p><strong>Velocidad maxima de desplazamiento</strong>: 12.5 km/h</p>
+            <h4>Dimenciones del equipo</h4>
+            <p><strong>Longitud con valde</strong>: 3.69m</p>
+            <p><strong>Ancho sobre neumaticos</strong>: 1.82m</p>
+            <p><strong>Altura</strong>: 2.09m</p>
+            <p><strong>Maxima elevacion</strong>: 3.12m </p>
+            <p><strong>Altura maxima de descarga</strong>: 2.46m</p>
+            <a href="https://wa.me/3176474894" target="_blank" class="cotizar">Cotizar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Vibrocompactadores -->
+      <div class="categoria">
+        <h2 onclick="toggleMenu('vibrocompactadores')">Vibrocompactadores</h2>
+        <div id="vibrocompactadores" class="listaModelos">
+          <div class="card">
+            <h3>FURD FYL-900</h3>
+            <img src="imagenes/dynapac250.jpg" alt="Vibrocompactador furd fyl-900">
+            <p><strong>Peso operativo</strong>: 1,500 kg</p>
+            <p><strong>fuerza de vibracion/exitacion</strong>: 30 kN</p>
+            <p><strong>Ancho de tambor</strong>: 900mm</p>
+            <p><strong>Diametro del tambor</strong>: 560mm</p>
+            <p><strong>velocidad de desplazamiento</strong>:0 a 8 km/h</p>
+            <p><strong>Capacidad de pendiente</strong>: 30%</p>
+            <p><strong>Tanque de agua</strong>: 100 Litros</p>
+            <a href="https://wa.me/3176474894" target="_blank" class="cotizar">Cotizar</a>
+          </div>
+          <div class="card">
+            <h3>Rodillo Vibratorio Manual</h3>
+            <img src="imagenes/catcs54b.jpg" alt="Rodillo Vibratorio Manual">
+            <p><strong>Modelo TSR350H</strong></p>
+            <p><strong>Peso</strong>: 350 kg</p>
+            <p><strong>Potencia</strong>: 5.5 HP</p>
+            <p><strong>Frecuencia de vibracion</strong>: 70 Hz</p>
+            <p><strong>Fuerza de inpacto</strong>: 15 kN</p>
+            <p><strong> Medidas del rodillo</strong>: <strong>Diametro </strong>426mm <strong>Ancho </strong>600mm</p>
+            <p><strong>Velocidad de avance</strong>: 0 - 3.8 km/h</p>
+            <a href="https://wa.me/3176474894" target="_blank" class="cotizar">Cotizar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Elevadores -->
+      <div class="categoria">
+        <h2 onclick="toggleMenu('elevadores')">Elevadores</h2>
+        <div id="elevadores" class="listaModelos">
+          <div class="card">
+            <h3>Genie S-65</h3>
+            <img src="imagenes/genie65.jpg" alt="Elevador Genie S-65">
+            <p>Altura máxima: 21 m</p>
+            <a href="#contacto" class="cotizar">Cotizar</a>
+          </div>
+          <div class="card">
+            <h3>JLG 600AJ</h3>
+            <img src="imagenes/jlg600aj.jpg" alt="Elevador JLG 600AJ">
+            <p>Altura máxima: 18 m</p>
+            <a href="#contacto" class="cotizar">Cotizar</a>
+          </div>
+          <div class="card">
+            <h3>Haulotte HA16</h3>
+            <img src="imagenes/haulotte16.jpg" alt="Elevador Haulotte HA16">
+            <p>Altura máxima: 16 m</p>
+            <a href="#contacto" class="cotizar">Cotizar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cortadoras -->
+      <div class="categoria">
+        <h2 onclick="toggleMenu('cortadoras')">Cortadoras</h2>
+        <div id="cortadoras" class="listaModelos">
+          <div class="card">
+            <h3>Husqvarna FS5000</h3>
+            <img src="imagenes/husqvarna5000.jpg" alt="Cortadora Husqvarna FS5000">
+            <p>Profundidad de corte: 25 cm</p>
+            <a href="#contacto" class="cotizar">Cotizar</a>
+          </div>
+          <div class="card">
+            <h3>Stihl TS800</h3>
+            <img src="imagenes/stihl800.jpg" alt="Cortadora Stihl TS800">
+            <p>Profundidad de corte: 15 cm</p>
+            <a href="#contacto" class="cotizar">Cotizar</a>
+          </div>
+          <div class="card">
+            <h3>Makita EK7651H</h3>
+            <img src="imagenes/makita7651.jpg" alt="Cortadora Makita EK7651H">
+            <p>Profundidad de corte: 20 cm</p>
+            <a href="#contacto" class="cotizar">Cotizar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Allanadoras -->
+      <div class="categoria">
+        <h2 onclick="toggleMenu('allanadoras')">Allanadoras</h2>
+        <div id="allanadoras" class="listaModelos">
+          <div class="card">
+            <h3>Whiteman J36</h3>
+            <img src="imagenes/whiteman36.jpg" alt="Allanadora Whiteman J36">
+            <p>Diámetro: 90 cm</p>
+            <a href="#contacto" class="cotizar">Cotizar</a>
+          </div>
+          <div class="card">
+            <h3>Allen Pro Rider</h3>
+            <img src="imagenes/allenpro.jpg" alt="Allanadora Allen Pro Rider">
+            <p>Diámetro: 120 cm</p>
+            <a href="#contacto" class="cotizar">Cotizar</a>
+          </div>
+          <div class="card">
+            <h3>Wacker CRT48</h3>
+            <img src="imagenes/wacker48.jpg" alt="Allanadora Wacker CRT48">
+            <p>Diámetro: 122 cm</p>
+            <a href="#contacto" class="cotizar">Cotizar</a>
+          </div>
+        </div>
+      </div>
+
     </div>
-  </div>
-
-  <!-- Minicargador -->
-  <div class="card">
-    <h3>Minicargador Bobcat S650</h3>
-    <img src="imagenes/minicargadorBobcat.jpg" alt="Minicargador Bobcat"
-         onclick="toggleInfo('infoBobcat')">
-    <div id="infoBobcat" class="info">
-      <p><strong>Peso operativo:</strong> 3,800 kg</p>
-      <p><strong>Capacidad de carga:</strong> 1,200 kg</p>
-      <p><strong>Altura máxima:</strong> 3.2 m</p>
-      <p><strong>Medidas:</strong> 3.4 m largo x 1.8 m ancho</p>
-    </div>
-  </div>
-
-  <!-- Retroexcavadora -->
-  <div class="card">
-    <h3>Retroexcavadora JCB 3CX</h3>
-    <img src="imagenes/retroexcavadora.jpg" alt="Retroexcavadora JCB"
-         onclick="toggleInfo('infoRetro')">
-    <div id="infoRetro" class="info">
-      <p><strong>Peso operativo:</strong> 8,000 kg</p>
-      <p><strong>Capacidad de carga:</strong> 1,000 kg</p>
-      <p><strong>Altura máxima:</strong> 5.5 m</p>
-      <p><strong>Medidas:</strong> 5.8 m largo x 2.3 m ancho</p>
-    </div>
-  </div>
-
-  <!-- Grúa -->
-  <div class="card">
-    <h3>Grúa Liebherr LTM 1050</h3>
-    <img src="imagenes/grua.jpg" alt="Grúa Liebherr"
-         onclick="toggleInfo('infoGrua')">
-    <div id="infoGrua" class="info">
-      <p><strong>Capacidad de carga:</strong> 50 toneladas</p>
-      <p><strong>Altura máxima:</strong> 38 m</p>
-      <p><strong>Peso operativo:</strong> 36,000 kg</p>
-      <p><strong>Medidas:</strong> 12 m largo x 2.5 m ancho</p>
-    </div>
-  </div>
-
-  <!-- Mezcladora -->
-  <div class="card">
-    <h3>Mezcladora de Concreto 400L</h3>
-    <img src="imagenes/mezcladora.jpg" alt="Mezcladora de Concreto"
-         onclick="toggleInfo('infoMezcladora')">
-    <div id="infoMezcladora" class="info">
-      <p><strong>Capacidad del tambor:</strong> 400 litros</p>
-      <p><strong>Producción:</strong> 6 m³/h</p>
-      <p><strong>Peso:</strong> 250 kg</p>
-      <p><strong>Medidas:</strong> 1.5 m largo x 0.9 m ancho</p>
-    </div>
-  </div>
-</div>
+  </main>
 
 <footer id="contacto">
+  <nav> <a href="#inicio">Inicio</a></nav>
   <h2>Contacto</h2>
   <p>Teléfono: 3176474894</p>
   <a href="https://wa.me/3176474894" target="_blank">Whatsapp</a>
@@ -91,11 +235,12 @@
 </footer>
 
 <script>
-function toggleInfo(id) {
-  const info = document.getElementById(id);
-  info.classList.toggle("show");
-}
+  function toggleMenu(id) {
+    const menu = document.getElementById(id);
+    menu.style.display = (menu.style.display === "block") ? "none" : "block";
+  }
 </script>
+
 
 </body>
 </html>
