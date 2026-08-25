@@ -1,6 +1,19 @@
-body { font-family: Arial, sans-serif; margin: 0; padding: 0; background:#f9f9f9; }
+*, *::before, *::after{
+  box-sizing: border-box;
+  max-width: 100%;
+}
+body { 
+  font-family: Arial, sans-serif;
+   margin: 0;
+    padding: 0;
+     background:#f9f9f9;
+     width: 100%;
+     min-height: 100vh;
+     display: flex;
+     flex-direction: column;
+     }
 
-    /* Header y menú */
+    
     .menu { background: #000; padding: 15px; text-align:center; }
     .menu a { 
       color: #fff; 
@@ -9,27 +22,29 @@ body { font-family: Arial, sans-serif; margin: 0; padding: 0; background:#f9f9f9
       font-weight: bold; 
       transition: color 0.3s ease; 
     }
-    .menu a:hover { color: #800000; } /* vinotinto */
+    .menu a:hover { color: #800000; } 
 
-    /* Contenedor de tarjetas */
+    
     .contenedor { 
-      padding: 30px; 
+      padding: 10px; 
       display: flex; 
       flex-wrap: wrap; 
-      gap: 25px; 
+      gap: 15px; 
       justify-content: center;
+      width: 100%;
     }
 
-    /* Tarjetas */
+    
     .card {
       border: 2px solid #000;
       border-radius: 10px;
-      width: 250px;
+      width: 100%;
+      max-width: 300px;
       padding: 15px;
       text-align: center;
       background: #fff;
       box-shadow: 4px 4px 12px rgba(0,0,0,0.2);
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      transition: transform 1s ease, box-shadow 1s ease;
     }
     .card:hover {
       transform: translateY(-5px);
@@ -38,16 +53,16 @@ body { font-family: Arial, sans-serif; margin: 0; padding: 0; background:#f9f9f9
     }
     .card h3 { color: #000; }
 
-    /* Imagen */
+    
     .card img {
-      width: 100%; /* ahora ocupa todo el ancho de la tarjeta */
+      width: 100%; 
       border-radius: 8px;
       cursor: pointer;
       transition: transform 0.3s ease;
     }
     .card img:hover { transform: scale(1.05); }
 
-    /* Ficha técnica con animación */
+    
     .info {
       max-height: 0;
       opacity: 0;
@@ -61,30 +76,51 @@ body { font-family: Arial, sans-serif; margin: 0; padding: 0; background:#f9f9f9
       max-height: 300px;
       opacity: 1;
     }
-    .info p strong { color: #800000; } /* vinotinto */
+    .info p strong { color: #800000; } 
 
-    /* Footer */
+    
     footer {
-      background: #000;   /* negro */
-      color: #fff;        /* texto blanco */
+      background: #000; 
+      color: #fff;       
       text-align: center;
       padding: 20px;
     }
-    footer h2 { color: #800000; } /* vinotinto */
+    footer h2 { color: #800000; } 
     footer a { color: #fff; margin: 0 10px; text-decoration: none; }
     footer a:hover { color: #800000; }
 
-    /* 📱 Media query para pantallas pequeñas */
-    @media (max-width: 600px) {
-      .contenedor {
-        flex-direction: column; /* tarjetas en columna */
-        align-items: center;
-      }
-      .card {
-        width: 90%; /* tarjetas ocupan casi todo el ancho */
-      }
-    }
-    /* Estilos generales */
+    
+   @media (max-width: 600px) {
+  #alquiler, 
+  .listaCategorias, 
+  .categoria {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+    
+  }
+  .categoria h2 {
+    width: 100% !important;
+    display: block !important;
+    box-sizing: border-box !important;
+    text-align: center;
+  }
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  #alquiler {
+    flex: 1;
+  }
+ 
+}
+    
 body {
   font-family: Arial, sans-serif;
   margin: 0;
@@ -92,24 +128,28 @@ body {
 }
 
 header, footer {
-  background-color: #000;
+  background-color: #000000;
   color: #fff;
   text-align: center;
-  padding: 1rem;;
+  font-size: 1.2rem;
+  padding:5px 0;
 }
 
 h1 {
-  color: #e60000; /* rojo corporativo */
+  color: #e60000;
+  margin-bottom: 50px !important;
+  font-size: 150%;
+  margin: 5px 0;
 }
 
 nav a {
-  color: #fff;
+  color: #ffffff;
   margin: 0 10px;
   text-decoration: none;
   cursor: pointer;
 }
 
-/* Categorías y modelos */
+
 .categoria h2 {
   cursor: pointer;
   background: #e60000;
@@ -118,9 +158,10 @@ nav a {
   padding: 0.5rem;
   border-radius: 5px;
   margin: 1rem 0;
+  transition:background 1s;
 }
 .categoria h2:hover {
-  background: #060000;
+  background: #020006;
 }
 
 .listaCategorias{
@@ -135,14 +176,15 @@ nav a {
   border-radius: 6px;
 }
 
-/* Tarjetas */
 .card {
   background-color: #fff;
   border: 2px solid #e60000;
   border-radius: 8px;
-  margin: 1rem;
+  margin: 1rem auto;
   padding: 1rem;
-  width: 300px;
+  width: 90%;
+  max-width: 300px;
+  box-sizing: border-box;
   transition: transform 0.3s;
 }
 
@@ -155,7 +197,6 @@ nav a {
   border-radius: 5px;
 }
 
-/* Botón Cotizar */
 .cotizar {
   display: block;
   margin-top: 10px;
@@ -165,15 +206,12 @@ nav a {
   padding: 0.5rem;
   text-decoration: none;
   border-radius: 5px;
+  transition: background 1s ease;
+}
+.cotizar:hover{
+  background: #e70813;
 }
 
-/* Diseño responsivo */
-@media (max-width: 768px) {
-  .card {
-    width: 90%;
-  }
-}
-/* Sección de inicio */
 .inicio {
   background-color: #f4f4f4;
   padding: 2rem;
@@ -181,7 +219,7 @@ nav a {
 }
 
 .inicio h2 {
-  color: #e60000; /* rojo corporativo */
+  color: #e60000; 
   margin-bottom: 1rem;
 }
 
@@ -198,7 +236,7 @@ nav a {
   border: 3px solid #e60000;
   border-radius: 8px;
 }
-/* Estilos generales del menú */
+
 nav {
   margin-top: 0.5rem;
   text-align: center;
@@ -218,30 +256,29 @@ nav a:hover {
   background-color: #e60000; /* rojo corporativo */
 }
 
-/* Página activa */
 nav a.active {
   background-color: #e60000;
   color: #fff;
 }
-/* Header fijo */
+
 header {
-  position: fixed;       /* lo mantiene fijo arriba */
-  top: 0;                /* pegado al borde superior */
+  position: fixed;      
+  top: 0;               
   left: 0;
-  width: 100%;           /* ocupa todo el ancho */
-  background-color: #000; /* negro corporativo */
+  width: 100%;           
+  background-color: #060000; 
   color: #fff;
   padding: 1rem 0;
-  z-index: 1000;         /* asegura que quede encima del contenido */
+  z-index: 1000;         
 }
 
-/* Ajuste para que el contenido no quede tapado por el header */
+
 body {
   margin: 0;
-  padding-top: 190px;     /* espacio equivalente a la altura del header */
+  padding-top: 9rem;    
 }
 
-/* Menú de navegación */
+
 nav {
   text-align: center;
 }
@@ -265,4 +302,54 @@ nav a.active {
   background-color: #e60000;
   color: #fff;
 }
+footer{
+  background-color: #060000;
+  padding: 10px 0;
+  text-align: center;
+}
+footer h2,
+footer h3{
+  font-size: 1rem;
+  margin: 3px 0;
+  color: #e60000;
+}
+footer p, 
+footer a{
+  font-size: 0.85rem;
+  margin: 2px 0;
+  color: #ffffff;
+
+}
+#contacto{
+  text-align:center;
+  padding: 20px;
+  background-color: #000;
+  color: #fff;
+}
+.contacto-links{
+  display: flex;
+  justify-content: left;
+  gap: 15px;
+  margin: 10px 0;
+}
+#contacto a{
+  color: #fff;
+  text-decoration: none;
+}
+#contacto a:hover{
+  color: #e60000;
+}
+.copyright{
+  margin-top: 15px;
+  font-size: 0.9rem;
+}
+body{
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.contenedor{
+  flex: 1;
+}
+
 
