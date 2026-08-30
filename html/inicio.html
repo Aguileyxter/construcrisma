@@ -1,54 +1,78 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Construcrisma</title>
   <link rel="stylesheet" href="../css/estilos.css">
+  <link rel="icon" href="../img/logo.jpg">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
 </head>
+
 <body>
-  <header class="header">
-  
-    <nav>
-      <a href="inicio.html" class="active">Inicio</a>
-      <a href="Alquiler.html">Alquiler</a>
-      <a href="contacto.html">Contacto</a>
-    </nav>
-  </header>
-  <section id="inicio" class="inicio">
-    <div class="bienvenida">
-      <h2>Bienvenido a Construcrisma</h2>
-      <p>
-        Somos especialistas en el <strong>alquiler de maquinaria pesada</strong> para construcción.  
-        Encuentra excavadoras, minicargadores, vibrocompactadores, elevadores y mucho más, con la mejor atención y soporte técnico.
-      </p>
-      <img src="imagenes/portada.jpg" alt="Imagen de construcción" class="portada">
+  <div class="contenedor">
+
+    <header class="header" id="inicio">
+      <a href="#">
+       <img src="../img/logor.png "alt="construCrisma">
+       </a>
+      <nav class="menu">
+        <a href="inicio.html" class="active">Inicio</a>
+        <a href="Alquiler.html">Alquiler</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </header>
+
+    <main class="main-inicio">
+      <section id="inicio">
+        <div class="bienvenida">
+          <h2>Bienvenido a Construcrisma</h2>
+          <p>
+            Somos especialistas en el <strong>alquiler de maquinaria pesada</strong> para construcción.
+            Encuentra excavadoras, minicargadores, vibrocompactadores, elevadores y mucho más,
+            con la mejor atención y soporte técnico.
+          </p>
+        </div>
+      </section>
+      <section class="portada">
+        <div id="portada"><img class="bienvenida" src="../img/image_53765dc6 (1).png" alt="Imagen de construcción"
+            class="portada"></div>
+      </section>
       <div class="acciones">
-        <a href="alquiler.html" class="cotizar">Ver Catálogo</a>
-        <a href="https://wa.me/3176474894" target="_blank" class="cotizar">comunicate con un asesor</a>
+        <a href="alquiler.html" class="btn btn_dark">Ver Catálogo</a>
+        <a href="https://wa.me/3176474894" target="_blank" class="btn btn_dark">Comunícate con un asesor</a>
       </div>
-    </div>
-  </section>
 
-<footer id="contacto">
-  
-  <h2>¡contactanos!</h2>
-   
- <div class="contacto-links"> 
-    <a href="https://wa.me/3176474894" target="_blank">Whatsapp</a>
-    <a href="mailto:construcrisma@gmail.com?subject=consulta&body=">Correo</a>
-    <a href="tel:3176474894">llamar</a>
+      <section class="contacto-seccion">
+        <h3 class="titulo-contacto">¡Contáctanos!</h3>
+        <br>
+        <div class="contacto-links">
+          <a href="https://wa.me/3176474894" target="_blank">
+            <i class="fa-brands fa-whatsapp"></i> Whatsapp
+          </a>
+          <a href="mailto:construcrisma@gmail.com?subject=consulta">
+            <i class="fa-solid fa-envelope"></i> Correo
+          </a>
+          <a href="tel:3176474894">
+            <i class="fa-solid fa-phone"></i> Llamar
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contacto">
+      <p class="copyright">© 2026 Construcrisma. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+      function toggleMenu(id) {
+        const menu = document.getElementById(id);
+        menu.style.display = (menu.style.display === "block") ? "none" : "block";
+      }
+    </script>
   </div>
-  <p class="copyright">© 2026 Construcrisma. Todos los derechos reservados.</p>
-</footer>
-
-<script>
-  function toggleMenu(id) {
-    const menu = document.getElementById(id);
-    menu.style.display = (menu.style.display === "block") ? "none" : "block";
-  }
-</script>
-
 </body>
-</html>
 
+</html>

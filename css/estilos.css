@@ -11,30 +11,14 @@ body {
      min-height: 100vh;
      display: flex;
      flex-direction: column;
+     scroll-behavior: smooth;
      }
-
-    
-    .menu { background: #000; padding: 15px; text-align:center; }
-    .menu a { 
-      color: #fff; 
-      margin: 0 15px; 
-      text-decoration: none; 
-      font-weight: bold; 
-      transition: color 0.3s ease; 
-    }
-    .menu a:hover { color: #800000; } 
-
-    
-    .contenedor { 
-      padding: 10px; 
-      display: flex; 
-      flex-wrap: wrap; 
-      gap: 15px; 
-      justify-content: center;
-      width: 100%;
-    }
-
-    
+     body{
+  margin: 0;
+  padding-top: 9rem;    
+}
+/*aqui esta lo de la pagina de alquiler*/
+  
     .card {
       border: 2px solid #000;
       border-radius: 10px;
@@ -62,34 +46,6 @@ body {
     }
     .card img:hover { transform: scale(1.05); }
 
-    
-    .info {
-      max-height: 0;
-      opacity: 0;
-      overflow: hidden;
-      transition: max-height 0.5s ease, opacity 0.5s ease;
-      text-align: left;
-      margin-top: 10px;
-      font-size: 14px;
-    }
-    .info.show {
-      max-height: 300px;
-      opacity: 1;
-    }
-    .info p strong { color: #800000; } 
-
-    
-    footer {
-      background: #000; 
-      color: #fff;       
-      text-align: center;
-      padding: 20px;
-    }
-    footer h2 { color: #800000; } 
-    footer a { color: #fff; margin: 0 10px; text-decoration: none; }
-    footer a:hover { color: #800000; }
-
-    
    @media (max-width: 600px) {
   #alquiler, 
   .listaCategorias, 
@@ -120,39 +76,17 @@ body {
   }
  
 }
-    
-body {
-  font-family: Arial, sans-serif;
-  margin: 0;
-  background-color: #f4f4f4;
-}
-
-header, footer {
-  background-color: #000000;
-  color: #fff;
-  text-align: center;
-  font-size: 1.2rem;
-  padding:5px 0;
-}
-
 h1 {
-  color: #e60000;
+  color: #000;
   margin-bottom: 50px !important;
   font-size: 150%;
   margin: 5px 0;
-}
-
-nav a {
-  color: #ffffff;
-  margin: 0 10px;
+  text-align: center;
   text-decoration: none;
-  cursor: pointer;
 }
-
-
 .categoria h2 {
   cursor: pointer;
-  background: #e60000;
+  background: #800000;
   color: #fff;
   text-align: center;
   padding: 0.5rem;
@@ -209,9 +143,207 @@ nav a {
   transition: background 1s ease;
 }
 .cotizar:hover{
-  background: #e70813;
+  background: #800000;
+}
+.portada {
+  max-width: 100%;
+  height: auto;
+  border: 3px solid #800000;
+  border-radius: 8px;
+}
+/*header general*/
+header {
+  position: fixed;      
+  top: 0;               
+  left: 0;
+  width: 100%;           
+  background-color: #060000; 
+  color: #fff;
+  padding: 2rem 1rem;
+  z-index: 1000; 
+  display:flex;
+  align-items: center;
+  justify-content: space-between; 
+  box-sizing: border-box;       
+}
+.header img{
+  height:50px;
+  width: auto;
+}
+.menu {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+       background: #000; 
+      padding: 10px 15px ; 
+      text-align:center;
+     }
+    .menu a { 
+      color: #fff; 
+      margin: 0 15px; 
+      text-decoration: none; 
+      font-weight: bold; 
+      transition: color 0.3s ease; 
+    }
+    .menu a:hover {
+       color: #800000; 
+      } 
+/* aqui estan los ajustes de nav general*/
+nav {
+  margin-top: 0.5rem;
+  text-align: center;
 }
 
+nav a {
+  color: #fff;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+}
+nav a:hover {
+  background-color:#000;
+}
+
+nav a.active {
+  background-color:#800000;
+  color: #fff;
+}
+
+/* Bloque de contacto dentro del main */
+.contacto-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12%;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.contacto-links a {
+  display:flex;
+  background-color: #000;
+  color: #ffffff;
+  padding: 8px 16px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  display: inline-flex;
+  justify-content: center;
+  gap: 6px;
+  transition: background-color 0.2 aese;
+}
+.contacto-links a{
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.contacto-links a:hover {
+  background-color: #e60000;
+  color: #fff;
+}
+
+.contacto-links i {
+  font-size: 1.2rem;
+}
+.btn_dark{
+  flex: 1;
+  display: block;
+  background-color: #000;
+  color: #ffffff;
+  text-align: center;
+  font-weight: bold;
+  border-radius: 4px;
+  padding: 12px 16px;
+  text-decoration: none;
+
+}
+.contacto-seccion{
+  grid-column: 1 / -1;
+  text-align: center;
+  margin-top: 15px;
+  border-top: 1px solid #e60000;
+  padding-top: 15px;
+}
+.titulo-contacto{
+  color: #e60000;
+  margin-bottom: 10px;
+  text-align:center
+}
+/* aqui está todo el manin de la pagina de inicio*/
+    .contenedor { 
+      flex: 1;
+      padding: 10px; 
+      display: flex; 
+      flex-wrap: wrap; 
+      gap: 15px; 
+      justify-content: center;
+      width: 100%;
+    }
+    .contenedor-inicio {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.main-inicio {   
+  display:grid; 
+  grid-template-columns:1fr 1fr;
+  gap: 20px;
+  align-items: center;
+  padding: 2rem;
+  flex: 1;
+}
+
+.bienvenida {
+  grid-column: 1;
+max-width: 300px;
+  height: auto;
+  border-radius: 6px;
+}
+.portada .img-portada{
+width: 100%;
+max-width: 100%;
+height: auto;
+object-fit: cover;
+border-radius: 8px;
+}
+.acciones{
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+.bienvenida-texto {
+
+  grid-column: 1;
+  text-align: left;
+  align-self: center; 
+}
+
+.bienvenida h2{
+  color: #800000;
+  text-align: center;
+}
+.bienvenida p{
+  text-align:left;
+}
+
+.bienvenida img {
+  grid-column: 2;
+  max-width: 250px;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  justify-self: center; 
+}
 .inicio {
   background-color: #f4f4f4;
   padding: 2rem;
@@ -230,126 +362,29 @@ nav a {
   margin: 0 auto 2rem auto;
 }
 
-.portada {
-  max-width: 100%;
-  height: auto;
-  border: 3px solid #e60000;
-  border-radius: 8px;
-}
-
-nav {
-  margin-top: 0.5rem;
-  text-align: center;
-}
-
-nav a {
-  color: #fff;
-  margin: 0 15px;
-  text-decoration: none;
-  font-weight: bold;
-  padding: 8px 12px;
-  border-radius: 4px;
-  transition: background-color 0.3s ease;
-}
-
-nav a:hover {
-  background-color: #e60000; /* rojo corporativo */
-}
-
-nav a.active {
-  background-color: #e60000;
-  color: #fff;
-}
-
-header {
-  position: fixed;      
-  top: 0;               
-  left: 0;
-  width: 100%;           
-  background-color: #060000; 
-  color: #fff;
-  padding: 1rem 0;
-  z-index: 1000;         
-}
-
-
-body {
-  margin: 0;
-  padding-top: 9rem;    
-}
-
-
-nav {
-  text-align: center;
-}
-
-nav a {
-  color: #fff;
-  margin: 0 15px;
-  text-decoration: none;
-  font-weight: bold;
-  padding: 8px 12px;
-  border-radius: 4px;
-  transition: background-color 0.3s ease;
-}
-
-nav a:hover {
-  background-color: #e60000; /* rojo corporativo */
-}
-
-/* Página activa */
-nav a.active {
-  background-color: #e60000;
-  color: #fff;
-}
-footer{
+/* aqui empieza el footer en general */
+footer {
+  margin-top: auto;
   background-color: #060000;
-  padding: 10px 0;
+  padding: 0;
   text-align: center;
+  width: 100%;
+  border-top: 1px solid #e60000;
 }
-footer h2,
-footer h3{
-  font-size: 1rem;
-  margin: 3px 0;
-  color: #e60000;
-}
-footer p, 
-footer a{
-  font-size: 0.85rem;
-  margin: 2px 0;
-  color: #ffffff;
 
-}
-#contacto{
-  text-align:center;
-  padding: 20px;
+footer p.copyright {
   background-color: #000;
   color: #fff;
+  font-size: 0.9rem;
+  padding: 8px 0;
+  margin: 0;
 }
-.contacto-links{
-  display: flex;
-  justify-content: left;
-  gap: 15px;
-  margin: 10px 0;
-}
-#contacto a{
-  color: #fff;
-  text-decoration: none;
-}
-#contacto a:hover{
-  color: #e60000;
-}
-.copyright{
+.copyright {
   margin-top: 15px;
   font-size: 0.9rem;
 }
-body{
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-}
-.contenedor{
-  flex: 1;
-}
+
+
+
 
 
