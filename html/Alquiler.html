@@ -9,13 +9,13 @@
 
 </head>
 <body>
- <header class="header" id="inicio">
+ <header class="header">
       <a href="#">
        <img src="../img/logor.png "alt="construCrisma">
        </a>
       <nav class="menu">
-        <a href="inicio.html" class="active">Inicio</a>
-        <a href="Alquiler.html">Alquiler</a>
+        <a href="inicio.html">Inicio</a>
+        <a href="Alquiler.html"class="active">Alquiler</a>
         <a href="contacto.html">Contacto</a>
       </nav>
     </header>
@@ -28,9 +28,9 @@
       <div class="categoria">
         <h2 onclick="toggleMenu('excavadoras')">Excavadoras</h2>
         <div id="excavadoras" class="listaModelos">
-          <div class="card">
+          <div class="card" id="hitachi">
             <h3>Hitachi 135 US</h3>
-            <img src="../img/" alt="Excavadora Hitachi 135 US">
+            <img src="../img/hitachi.jpg" alt="Excavadora Hitachi 135 US">
             <p><strong>Peso operativo</strong>: 13,400 a 14900 kg</p>
             <p><strong>largo de brazo"balancin"</strong>: 2.52m</p>
             <p><strong>profundidad maxima de excavacion</strong>:5.97 metros</p>
@@ -42,9 +42,9 @@
 
             <a href="https://wa.me/3176474894" target="_blank" class="cotizar">Cotizar</a>
           </div>
-          <div class="card">
+          <div class="card" id="cat">
             <h3>Caterpillar 306</h3>
-            <img src="imagenes/cat306.jpg" alt="Excavadora Caterpillar 306">
+            <img src="../img/Cat306.jpg" alt="Excavadora Caterpillar 306">
             <p><strong>Peso operativo</strong>: 5,795 kg</p>
             <p><strong>Ancho del equipo</strong>: 1.95 metros</p>
             <p><strong>capacidad valde</strong>: 0.22m³
@@ -64,9 +64,9 @@
       <div class="categoria">
         <h2 onclick="toggleMenu('minicargadores')">Minicargadores</h2>
         <div id="minicargadores" class="listaModelos">
-          <div class="card">
+          <div class="card" id="mi236B">
             <h3>Caterpillar 236B</h3>
-            <img src="imagenes/bobcat650.jpg" alt="Minicargador Caterpillar 236B">
+            <img src="../img/236b.jpg" alt="Minicargador Caterpillar 236B">
              <p><strong>Capacidad de carga</strong>: 884 kg</p>
             <p><strong>Peso operativo</strong>: 3,178 kg </p>
             <p><strong>Carga limite de equilibrio</strong>: 1769 kg</p>
@@ -81,9 +81,9 @@
             <p><strong>Altura maxima de descarga</strong>: 2.24m</p>
             <a href="https://wa.me/3176474894" target="_blank" class="cotizar">Cotizar</a>
           </div>
-          <div class="card">
+          <div class="card" id="mi246B">
             <h3>Caterpillar 246B</h3>
-            <img src="imagenes/cat246d.jpg" alt="Minicargador Caterpillar 246B">
+            <img src="../img/246b-.jpg" alt="Minicargador Caterpillar 246B">
             <h4>Especificaciones de operacion y carga</h4>
             <p><strong>Capacidad de carga</strong>: 907 kg</p>
             <p><strong>Peso operativo</strong>: 3239 kg </p>
@@ -101,9 +101,9 @@
 
             <a href="https://wa.me/3176474894" target="_blank" class="cotizar">Cotizar</a>
           </div>
-          <div class="card">
+          <div class="card" id="JCB">
             <h3>JCB 225</h3>
-            <img src="imagenes/jcb270.jpg" alt="Minicargador JCB 225">
+            <img src="../img/jcb.jpg" alt="Minicargador JCB 225">
             <p><strong>Capacidad de carga</strong>: 1,021 kg</p>
             <p><strong>Peso operativo</strong>: 3,611 kg </p>
             <p><strong>Carga limite de equilibrio</strong>: 2,042 kg</p>
@@ -228,6 +228,7 @@
 
     </div>
   </main>
+          <!--a partir de aqui funciona como footer no cambiar-->
   <section class="contacto-seccion">
         <h3 class="titulo-contacto">¡Contáctanos!</h3>
         <br>

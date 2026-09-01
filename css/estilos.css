@@ -87,7 +87,7 @@ h1 {
 .categoria h2 {
   cursor: pointer;
   background: #800000;
-  color: #fff;
+  color: #000;
   text-align: center;
   padding: 0.5rem;
   border-radius: 5px;
@@ -96,6 +96,7 @@ h1 {
 }
 .categoria h2:hover {
   background: #020006;
+  color: #800000;
 }
 
 .listaCategorias{
@@ -106,8 +107,33 @@ h1 {
   display: none;
    margin: 10px 0;
   padding: 10px;
-  background-color: #111;
+  /*hay que ponerle id a todos para poner imagen de fondo*/
+  background-color: #000;
   border-radius: 6px;
+}
+#excavadoras{
+  background-image: url(../img/fondocards.jpg);
+
+}
+#hitachi{
+  background-color: #ff6600;
+  color: #fff;
+}
+#cat{
+  background-color: #ffb81c;
+}
+
+#minicargadores{
+  background-image: url(../img/fondocardsm.png);
+}
+#mi236B{
+  background-color: #ffb81c;
+}
+#mi246B{
+   background-color: #ffb81c;
+}
+#JCB{
+  background-color: #fcb026;
 }
 
 .card {
@@ -185,8 +211,9 @@ header {
       font-weight: bold; 
       transition: color 0.3s ease; 
     }
-    .menu a:hover {
-       color: #800000; 
+    .menu a:hover
+     {
+       color: #000; 
       } 
 /* aqui estan los ajustes de nav general*/
 nav {
@@ -200,12 +227,12 @@ nav a {
   text-decoration: none;
   font-weight: bold;
   padding: 8px 12px;
-  border-radius: 4px;
+  border-radius: 10px 0;
   transition: background-color 0.3s ease;
   cursor: pointer;
 }
 nav a:hover {
-  background-color:#000;
+  background-color:#800000;
 }
 
 nav a.active {
@@ -228,7 +255,7 @@ nav a.active {
   background-color: #000;
   color: #ffffff;
   padding: 8px 16px;
-  border-radius: 4px;
+  border-radius: 10px 0;
   text-decoration: none;
   font-size: 0.9rem;
   font-weight: 500;
@@ -247,7 +274,7 @@ nav a.active {
 }
 
 .contacto-links a:hover {
-  background-color: #e60000;
+  background-color: #800000;
   color: #fff;
 }
 
@@ -258,20 +285,35 @@ nav a.active {
   flex: 1;
   display: block;
   background-color: #000;
-  color: #ffffff;
+  color: #fff;
   text-align: center;
   font-weight: bold;
-  border-radius: 4px;
+  border-radius: 10px 0 ;
   padding: 12px 16px;
   text-decoration: none;
-
+  transition: color 0.3 ease;
+  cursor: pointer;
+}
+.btn_dark:hover{
+  background-color: #800000;
+  color: #000;
+}
+.btn_dark a:hover{
+  color: #000;
 }
 .contacto-seccion{
   grid-column: 1 / -1;
   text-align: center;
   margin-top: 15px;
-  border-top: 1px solid #e60000;
-  padding-top: 15px;
+  border-top: 1px solid #800000;
+  padding-top: 15px; 
+}
+.contacto-links{
+  transition: color 0.3 ease;
+  cursor: pointer;
+}
+.contacto-links a:hover{
+  color: #000;
 }
 .titulo-contacto{
   color: #e60000;
