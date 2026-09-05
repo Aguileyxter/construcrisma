@@ -239,7 +239,6 @@ nav a.active {
   background-color:#800000;
   color: #fff;
 }
-
 /* Bloque de contacto dentro del main */
 .contacto-links {
   display: flex;
@@ -248,6 +247,8 @@ nav a.active {
   gap: 12%;
   margin-top: 10px;
   text-align: center;
+  transition: color 0.3 ease;
+  cursor: pointer;
 }
 
 .contacto-links a {
