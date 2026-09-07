@@ -18,7 +18,7 @@
     <nav class="menu">
       <a href="inicio.html">Inicio</a>
       <a href="Alquiler.html" class="active">Alquiler</a>
-      <a href="contacto.html">Contacto</a>
+      <a href="nosotros.html">Nosotros</a>
     </nav>
   </header>
   <br>
@@ -288,21 +288,7 @@
       menu.style.display = (menu.style.display === "block") ? "none" : "block";
     }
   </script>-->
-  <script>
-    function toggleMenu(id) {
-      const todosLosMenus = document.querySelectorAll('.listaModelos');
-      todosLosMenus.forEach(menu => {
-        if (menu.id !== id) {
-          menu.style.display = 'none';
-        }
-      });
-      const menuTarget = document.getElementById(id);
-      if (menuTarget.style.display === 'grid') {
-        menuTarget.style.display = 'none';
-      } else {
-        menuTarget.style.display = 'grid';
-      }
-    }
+  <script src="../js/animaciones.js">
   </script>
 </body>
 

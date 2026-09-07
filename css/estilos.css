@@ -6,7 +6,7 @@ body {
   font-family: Arial, sans-serif;
    margin: 0;
     padding: 0;
-     background:#f9f9f9;
+     background:#d9d9d9;
      width: 100%;
      min-height: 100vh;
      display: flex;
@@ -94,7 +94,8 @@ h1 {
   text-decoration: none;
 }
 .categoria{
-  background-color: #ffffff;
+  background-color: #d9d9d9;
+  border-color:#ffffff ;
   border: 1px solid #e0e0e0;
   border-radius: 12px;
   padding: 20px;
@@ -164,14 +165,14 @@ h1 {
 }
 #hitachi{
   background-color: #ff6600;
-  color: #fff;
+  color: #000;
 }
 #cat{
   background-color: #ffb81c;
 }
 
 #minicargadores{
-  background-color: #000);
+  background-color: #000;
 }
 #mi236B{
   background-color: #ffb81c;
@@ -221,7 +222,9 @@ header {
 .header img{
   height:50px;
   width: auto;
+  animation: aparecerLogo 1.2s ease-out;
 }
+
 .menu {
       display: flex;
       align-items: center;
@@ -289,15 +292,10 @@ nav a.active {
   justify-content: center;
   gap: 6px;
   transition: background-color 0.2 aese;
-}
-.contacto-links a{
-  color: #ffffff;
-  text-decoration: none;
-  font-weight: 500;
-  display: flex;
   align-items: center;
-  gap: 6px;
 }
+  
+
 
 .contacto-links a:hover {
   background-color: #800000;
@@ -331,7 +329,7 @@ nav a.active {
   grid-column: 1 / -1;
   text-align: center;
   margin-top: 15px;
-  border-top: 1px solid #800000;
+  border-top: 1px solid #e60000;
   padding-top: 15px; 
 }
 .contacto-links{
@@ -342,7 +340,7 @@ nav a.active {
   color: #000;
 }
 .titulo-contacto{
-  color: #e60000;
+  color: #800000;
   margin-bottom: 10px;
   text-align:center
 }
@@ -413,7 +411,7 @@ border-radius: 8px;
   justify-self: center; 
 }
 .inicio {
-  background-color: #f4f4f4;
+  background-color: #d9d9d9;
   padding: 2rem;
   text-align: center;
 }
@@ -429,7 +427,6 @@ border-radius: 8px;
   max-width: 800px;
   margin: 0 auto 2rem auto;
 }
-
 /* aqui empieza el footer en general */
 footer {
   margin-top: auto;
@@ -450,4 +447,8 @@ footer p.copyright {
 .copyright {
   margin-top: 15px;
   font-size: 0.9rem;
+}
+@keyframes aparecerLogo {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
 }
