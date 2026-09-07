@@ -6,7 +6,7 @@ body {
   font-family: Arial, sans-serif;
    margin: 0;
     padding: 0;
-     background:#f9f9f9;
+     background:#d9d9d9;
      width: 100%;
      min-height: 100vh;
      display: flex;
@@ -19,63 +19,72 @@ body {
 }
 /*aqui esta lo de la pagina de alquiler*/
   
-    .card {
-      border: 2px solid #000;
-      border-radius: 10px;
-      width: 100%;
-      max-width: 300px;
-      padding: 15px;
-      text-align: center;
-      background: #fff;
-      box-shadow: 4px 4px 12px rgba(0,0,0,0.2);
-      transition: transform 1s ease, box-shadow 1s ease;
-    }
-    .card:hover {
-      transform: translateY(-5px);
-      box-shadow: 6px 6px 16px rgba(0,0,0,0.3);
-      border-color: #800000;
-    }
-    .card h3 { color: #000; }
-
-    
-    .card img {
-      width: 100%; 
-      border-radius: 8px;
-      cursor: pointer;
-      transition: transform 0.3s ease;
-    }
-    .card img:hover { transform: scale(1.05); }
-
-   @media (max-width: 600px) {
-  #alquiler, 
-  .listaCategorias, 
-  .categoria {
-    width: 100% !important;
-    max-width: 100% !important;
-    box-sizing: border-box !important;
-    margin-left: 0 !important;
-    margin-right: 0 !important;
-    padding-left: 10px !important;
-    padding-right: 10px !important;
-    
-  }
-  .categoria h2 {
-    width: 100% !important;
-    display: block !important;
-    box-sizing: border-box !important;
-    text-align: center;
-  }
-  body {
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-  }
-
-  #alquiler {
-    flex: 1;
-  }
- 
+.card {
+  display: flex !important;
+  flex-direction: row !important; 
+  align-items: center;
+  background: #ffb703;
+  border: 2px solid #000;
+  border-radius: 8px;
+  width: 100%;
+  gap: 25px; 
+  padding: 20px;
+  box-shadow: 4px 4px 12px rgba(0,0,0,0.2);
+  box-sizing: border-box;
+  margin-bottom: 25px !important;
+  margin-top: 0 !important;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
+
+.card:hover {
+  transform: translateY(-5px); 
+  box-shadow: 6px 12px 20px rgba(0,0,0,0.35);
+  border-color: #800000;
+}
+
+.card h3 { 
+  color: #000; 
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.card img {
+  width: 35% !important;
+  height: auto;
+  max-height: 220px; 
+  object-fit: contain;
+  margin: 0; 
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.card img:hover {
+  transform: scale(1.03);
+}
+
+.card-info {
+  width: 65%; 
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 4px;
+}
+
+.card p {
+  margin: 0;
+  padding: 5px 0;
+  border-bottom: 1px solid rgba(0,0,0,0.1);
+  font-size: 0.9rem;
+  width: 100%;
+}
+.alquiler-seccion {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
 h1 {
   color: #000;
   margin-bottom: 50px !important;
@@ -84,47 +93,86 @@ h1 {
   text-align: center;
   text-decoration: none;
 }
+.categoria{
+  background-color: #d9d9d9;
+  border-color:#ffffff ;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+  transition: transform 0,3s ease box-shadow 0.3 ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+.categoria:hover{
+  transform: translateY(-4px);
+  box-shadow:0 8px 20px rgba(0,0,0,0.12);
+  border-color: #800000;
+
+}
+
 .categoria h2 {
+  position: sticky;
+  top: 7.9rem;
+  z-index: 900;
   cursor: pointer;
   background: #800000;
-  color: #000;
+  color: #fff !important;
   text-align: center;
-  padding: 0.5rem;
-  border-radius: 5px;
-  margin: 1rem 0;
-  transition:background 1s;
+  padding: 0.8rem;
+  border-radius: 6px;
+  margin:0;
+  font-size: 1.1rem;
+  font-weight: bold;
+  transition: background 1s ease;
+  width: 100%;
 }
+
 .categoria h2:hover {
   background: #020006;
   color: #800000;
 }
-
-.listaCategorias{
-  display: block;
-  margin-left: 1rem;
+.categoria:has(.listaModelos[style*="display: grid"]) {
+  grid-column: span 3;
+  width: 100%;
 }
+
+.listaCategorias {
+  margin-left:2rem 1rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  align-items: start;
+}
+
 .listaModelos {
   display: none;
-   margin: 10px 0;
-  padding: 10px;
-  /*hay que ponerle id a todos para poner imagen de fondo*/
+  margin: 15px 0;
+  padding: 20px;
   background-color: #000;
   border-radius: 6px;
+  grid-template-columns: 1fr; 
+  gap: 20px;
+  width: 100%;
+  margin-top: 15px;
+  box-sizing: border-box;
 }
 #excavadoras{
-  background-image: url(../img/fondocards.jpg);
+  background-color: #000;
 
 }
 #hitachi{
   background-color: #ff6600;
-  color: #fff;
+  color: #000;
 }
 #cat{
   background-color: #ffb81c;
 }
 
 #minicargadores{
-  background-image: url(../img/fondocardsm.png);
+  background-color: #000;
 }
 #mi236B{
   background-color: #ffb81c;
@@ -134,27 +182,6 @@ h1 {
 }
 #JCB{
   background-color: #fcb026;
-}
-
-.card {
-  background-color: #fff;
-  border: 2px solid #e60000;
-  border-radius: 8px;
-  margin: 1rem auto;
-  padding: 1rem;
-  width: 90%;
-  max-width: 300px;
-  box-sizing: border-box;
-  transition: transform 0.3s;
-}
-
-.card:hover {
-  transform: scale(1.05);
-}
-
-.card img {
-  width: 100%;
-  border-radius: 5px;
 }
 
 .cotizar {
@@ -195,7 +222,9 @@ header {
 .header img{
   height:50px;
   width: auto;
+  animation: aparecerLogo 1.2s ease-out;
 }
+
 .menu {
       display: flex;
       align-items: center;
@@ -264,15 +293,10 @@ nav a.active {
   justify-content: center;
   gap: 6px;
   transition: background-color 0.2 aese;
-}
-.contacto-links a{
-  color: #ffffff;
-  text-decoration: none;
-  font-weight: 500;
-  display: flex;
   align-items: center;
-  gap: 6px;
 }
+  
+
 
 .contacto-links a:hover {
   background-color: #800000;
@@ -306,7 +330,7 @@ nav a.active {
   grid-column: 1 / -1;
   text-align: center;
   margin-top: 15px;
-  border-top: 1px solid #800000;
+  border-top: 1px solid #e60000;
   padding-top: 15px; 
 }
 .contacto-links{
@@ -317,7 +341,7 @@ nav a.active {
   color: #000;
 }
 .titulo-contacto{
-  color: #e60000;
+  color: #800000;
   margin-bottom: 10px;
   text-align:center
 }
@@ -388,7 +412,7 @@ border-radius: 8px;
   justify-self: center; 
 }
 .inicio {
-  background-color: #f4f4f4;
+  background-color: #d9d9d9;
   padding: 2rem;
   text-align: center;
 }
@@ -404,7 +428,6 @@ border-radius: 8px;
   max-width: 800px;
   margin: 0 auto 2rem auto;
 }
-
 /* aqui empieza el footer en general */
 footer {
   margin-top: auto;
@@ -426,8 +449,7 @@ footer p.copyright {
   margin-top: 15px;
   font-size: 0.9rem;
 }
-
-
-
-
-
+@keyframes aparecerLogo {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

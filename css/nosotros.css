@@ -1,0 +1,235 @@
+body.nosotros {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom, #d9d9d9, #7a7a7a);
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+.header-nosotros {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1a1a1a;
+  padding: 10px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.quienes-somos h4{
+    text-align: center;
+    color: #800000;
+}
+.quienes-somos{
+    text-align: center;
+}
+.header-nosotros img {
+  height: 60px;
+  animation: aparecerLogo 1.2s ease-out;
+}
+
+@keyframes aparecerLogo {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+.menu-nosotros a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 10px;
+  padding: 8px 12px;
+  transition: all 0.3s ease;
+}
+
+.menu-nosotros a:hover,
+.menu-nosotros a.active {
+  background-color: #a52a2a;
+  border-radius: 5px;
+  transform: scale(1.05);
+}
+
+/* ===== Portada ===== */
+.portada-nosotros {
+  position: relative;
+ width: 100%;
+ height: 300px;
+ overflow: hidden;
+
+}
+
+.portada-nosotros img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(70%);
+}
+
+.texto-portada {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+
+}
+
+.texto-portada h1 {
+  font-size: 2.5rem;
+  margin: 0;
+}
+
+.texto-portada p {
+  font-size: 1.2rem;
+  margin-top: 10px;
+}
+
+
+.section-nosotros section {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.6s ease-out;
+  padding: 20px;
+}
+
+.section-nosotros section.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+.bloque-nosotros {
+  background: rgba(255,255,255,0.85);
+  border-left: 4px solid #a52a2a;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+}
+
+.bloque-nosotros h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #a52a2a;
+}
+
+.bloque-nosotros i {
+  font-size: 1.5rem;
+  color: #a52a2a;
+}
+.contacto-nosotros {
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid #800000;
+  padding-top: 15px;
+}
+
+.contacto-nosotros a {
+  display: inline-block;
+  margin: 10px;
+  padding: 10px 20px;
+  background-color: #000;
+  color: #fff;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.contacto-nosotros a:hover {
+  background-color: #7a0000;
+  transform: scale(1.05);
+}
+
+.footer-nosotros {
+  text-align: center;
+  background-color: #1a1a1a;
+  color: #fff;
+  padding: 15px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 992px) {
+  .texto-portada h1 {
+    font-size: 2rem;
+  }
+  .texto-portada p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .menu-nosotros {
+    display: none;
+  }
+
+  .header-nosotros {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .header-nosotros::after {
+    font-size: 24px;
+    color: #fff;
+    cursor: pointer;
+  }
+
+  .section-nosotros section {
+    padding: 15px;
+  }
+
+  .contacto-nosotros a {
+    display: block;
+    width: 80%;
+    margin: 10px auto;
+  }
+
+  .texto-portada h1 {
+    font-size: 1.8rem;
+  }
+  .texto-portada p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .texto-portada h1 {
+    font-size: 1.5rem;
+  }
+  .texto-portada p {
+    font-size: 0.8rem;
+  }
+}
+/* Botón hamburguesa */
+.hamburguesa-nosotros {
+  display: none;
+  font-size: 24px;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Menú oculto en móviles */
+@media (max-width: 768px) {
+  .menu-nosotros {
+    display: none;
+    flex-direction: column;
+    background-color: #1a1a1a;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 200px;
+    padding: 10px;
+  }
+
+  .menu-nosotros a {
+    margin: 10px 0;
+    text-align: left;
+  }
+
+  .hamburguesa-nosotros {
+    display: block;
+  }
+
+  .menu-nosotros.menu-abierto {
+    display: flex;
+  }
+}
