@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Alquiler - Construcrisma</title>
-  <link rel="stylesheet" href="../css/estilos.css">
+  <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
 </head>
@@ -16,7 +16,7 @@
       <img src="../img/logor.png " alt="construCrisma">
     </a>
     <nav class="menu">
-      <a href="inicio.html">Inicio</a>
+      <a href="index.html">Inicio</a>
       <a href="Alquiler.html" class="active">Alquiler</a>
       <a href="nosotros.html">Nosotros</a>
     </nav>
@@ -26,6 +26,7 @@
   <main id="alquiler">
 
     <h1><strong>Catálogo de Equipos</strong></h1>
+    <h2 class="titulosh2">Equipos pesados</h2><br>
     <div id="listaCategorias" class="listaCategorias">
 
       <div class="categoria">
@@ -129,41 +130,41 @@
         </div>
       </div>
 
-
-      <div class="categoria">
-        <h2 onclick="toggleMenu('vibrocompactadores')">Vibrocompactadores</h2>
-        <div id="vibrocompactadores" class="listaModelos">
-          <div class="card">
-            <img src="imagenes/dynapac250.jpg" alt="Vibrocompactador furd fyl-900">
-            <div class="card-info">
-              <h3>FURD FYL-900</h3>
-              <p><strong>Peso operativo</strong>: 1,500 kg</p>
-              <p><strong>fuerza de vibracion/exitacion</strong>: 30 kN</p>
-              <p><strong>Ancho de tambor</strong>: 900mm</p>
-              <p><strong>Diametro del tambor</strong>: 560mm</p>
-              <p><strong>velocidad de desplazamiento</strong>:0 a 8 km/h</p>
-              <p><strong>Capacidad de pendiente</strong>: 30%</p>
-              <p><strong>Tanque de agua</strong>: 100 Litros</p>
-              <a href="https://wa.me/3176474894" target="_blank" class="cotizar">Cotizar</a>
+      
+        <div class="categoria">
+          <h2 onclick="toggleMenu('vibrocompactadores')">Vibrocompactadores</h2>
+          <div id="vibrocompactadores" class="listaModelos">
+            <div class="card">
+              <img src="imagenes/dynapac250.jpg" alt="Vibrocompactador furd fyl-900">
+              <div class="card-info">
+                <h3>FURD FYL-900</h3>
+                <p><strong>Peso operativo</strong>: 1,500 kg</p>
+                <p><strong>fuerza de vibracion/exitacion</strong>: 30 kN</p>
+                <p><strong>Ancho de tambor</strong>: 900mm</p>
+                <p><strong>Diametro del tambor</strong>: 560mm</p>
+                <p><strong>velocidad de desplazamiento</strong>:0 a 8 km/h</p>
+                <p><strong>Capacidad de pendiente</strong>: 30%</p>
+                <p><strong>Tanque de agua</strong>: 100 Litros</p>
+                <a href="https://wa.me/3176474894" target="_blank" class="cotizar">Cotizar</a>
+              </div>
             </div>
-          </div>
-          <div class="card">
-            <img src="imagenes/catcs54b.jpg" alt="Rodillo Vibratorio Manual">
-            <div>
-              <h3>Rodillo Vibratorio Manual</h3>
-              <p><strong>Modelo TSR350H</strong></p>
-              <p><strong>Peso</strong>: 350 kg</p>
-              <p><strong>Potencia</strong>: 5.5 HP</p>
-              <p><strong>Frecuencia de vibracion</strong>: 70 Hz</p>
-              <p><strong>Fuerza de inpacto</strong>: 15 kN</p>
-              <p><strong> Medidas del rodillo</strong>: <strong>Diametro </strong>426mm <strong>Ancho </strong>600mm
-              </p>
-              <p><strong>Velocidad de avance</strong>: 0 - 3.8 km/h</p>
-              <a href="https://wa.me/3176474894" target="_blank" class="cotizar">Cotizar</a>
+            <div class="card">
+              <img src="imagenes/catcs54b.jpg" alt="Rodillo Vibratorio Manual">
+              <div>
+                <h3>Rodillo Vibratorio Manual</h3>
+                <p><strong>Modelo TSR350H</strong></p>
+                <p><strong>Peso</strong>: 350 kg</p>
+                <p><strong>Potencia</strong>: 5.5 HP</p>
+                <p><strong>Frecuencia de vibracion</strong>: 70 Hz</p>
+                <p><strong>Fuerza de inpacto</strong>: 15 kN</p>
+                <p><strong> Medidas del rodillo</strong>: <strong>Diametro </strong>426mm <strong>Ancho </strong>600mm
+                </p>
+                <p><strong>Velocidad de avance</strong>: 0 - 3.8 km/h</p>
+                <a href="https://wa.me/3176474894" target="_blank" class="cotizar">Cotizar</a>
+              </div>
             </div>
           </div>
         </div>
-      </div>
 
       <!-- Elevadores -->
       <div class="categoria">
@@ -195,8 +196,13 @@
           </div>
         </div>
       </div>
+    </div>
+    <br>
 
-      <!-- Cortadoras -->
+    
+    <h2 class="titulosh2">Herramientas Manuales</h2>
+                    <!---cortadoras-->
+    <div id="listaCategorias" class="listaCategorias">
       <div class="categoria">
         <h2 onclick="toggleMenu('cortadoras')">Cortadoras</h2>
         <div id="cortadoras" class="listaModelos">
@@ -230,6 +236,66 @@
       <!-- Allanadoras -->
       <div class="categoria">
         <h2 onclick="toggleMenu('allanadoras')">Allanadoras</h2>
+        <div id="allanadoras" class="listaModelos">
+          <div class="card">
+            <img src="imagenes/whiteman36.jpg" alt="Allanadora Whiteman J36">
+            <div class="card-info">
+              <h3>Whiteman J36</h3>
+              <img src="imagenes/whiteman36.jpg" alt="Allanadora Whiteman J36">
+              <p>Diámetro: 90 cm</p>
+              <a href="#contacto" class="cotizar">Cotizar</a>
+            </div>
+          </div>
+          <div class="card">
+            <img src="imagenes/allenpro.jpg" alt="Allanadora Allen Pro Rider">
+            <div class="card-info">
+              <h3>Allen Pro Rider</h3>
+              <p>Diámetro: 120 cm</p>
+              <a href="#contacto" class="cotizar">Cotizar</a>
+            </div>
+          </div>
+          <div class="card">
+            <img src="imagenes/wacker48.jpg" alt="Allanadora Wacker CRT48">
+            <div class="card-info">
+              <h3>Wacker CRT48</h3>
+              <p>Diámetro: 122 cm</p>
+              <a href="#contacto" class="cotizar">Cotizar</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="categoria">
+        <h2 onclick="toggleMenu('allanadoras')">Soldadores</h2>
+        <div id="allanadoras" class="listaModelos">
+          <div class="card">
+            <img src="imagenes/whiteman36.jpg" alt="Allanadora Whiteman J36">
+            <div class="card-info">
+              <h3>Whiteman J36</h3>
+              <img src="imagenes/whiteman36.jpg" alt="Allanadora Whiteman J36">
+              <p>Diámetro: 90 cm</p>
+              <a href="#contacto" class="cotizar">Cotizar</a>
+            </div>
+          </div>
+          <div class="card">
+            <img src="imagenes/allenpro.jpg" alt="Allanadora Allen Pro Rider">
+            <div class="card-info">
+              <h3>Allen Pro Rider</h3>
+              <p>Diámetro: 120 cm</p>
+              <a href="#contacto" class="cotizar">Cotizar</a>
+            </div>
+          </div>
+          <div class="card">
+            <img src="imagenes/wacker48.jpg" alt="Allanadora Wacker CRT48">
+            <div class="card-info">
+              <h3>Wacker CRT48</h3>
+              <p>Diámetro: 122 cm</p>
+              <a href="#contacto" class="cotizar">Cotizar</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="categoria">
+        <h2 onclick="toggleMenu('allanadoras')">Ranas</h2>
         <div id="allanadoras" class="listaModelos">
           <div class="card">
             <img src="imagenes/whiteman36.jpg" alt="Allanadora Whiteman J36">

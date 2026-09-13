@@ -12,11 +12,10 @@ body {
      display: flex;
      flex-direction: column;
      scroll-behavior: smooth;
+       margin: 0;
+  padding-top: 9rem; 
      }
-     body{
-  margin: 0;
-  padding-top: 9rem;    
-}
+    
 /*aqui esta lo de la pagina de alquiler*/
   
 .card {
@@ -44,7 +43,7 @@ body {
 
 .card h3 { 
   color: #000; 
-  margin-top: 0;
++  margin-top: 0;
   margin-bottom: 10px;
 }
 
@@ -92,6 +91,9 @@ h1 {
   margin: 5px 0;
   text-align: center;
   text-decoration: none;
+}
+.titulosh2{
+  text-align: center;
 }
 .categoria{
   background-color: #d9d9d9;
@@ -142,7 +144,7 @@ h1 {
 .listaCategorias {
   margin-left:2rem 1rem;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 30px;
   align-items: start;
 }
@@ -210,7 +212,7 @@ header {
   top: 0;               
   left: 0;
   width: 100%;           
-  background-color: #060000; 
+  background-color: #020006; 
   color: #fff;
   padding: 2rem 1rem;
   z-index: 1000; 
@@ -451,4 +453,63 @@ footer p.copyright {
 @keyframes aparecerLogo {
   from { opacity: 0; transform: translateY(-20px); }
   to { opacity: 1; transform: translateY(0); }
+}
+/* 📱 Pantallas medianas (tablets) */
+@media (max-width: 992px) {
+  .alquiler-seccion,
+  .listaCategorias {
+    grid-template-columns: repeat(2, 1fr); 
+  }
+
+  .card {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .card img {
+    width: 80% !important;
+    max-height: 180px;
+  }
+
+  .card-info {
+    width: 100%;
+    text-align: center;
+    align-items: center;
+  }
+}
+
+/* 📱 Pantallas pequeñas (móviles) */
+@media (max-width: 600px) {
+  .alquiler-seccion,
+  .listaCategorias {
+    grid-template-columns: 1fr; /* 1 columna */
+  }
+
+  .card {
+    flex-direction: column;
+    width: 100%;
+    padding: 15px;
+    gap: 12px;
+  }
+
+  .card img {
+    width: 100% !important;
+    max-height: 160px;
+  }
+
+  .card-info {
+    width: 100%;
+    text-align: center;
+    align-items: center;
+  }
+
+  h1 {
+    font-size: 120%; /
+  }
+
+  .categoria h2 {
+    font-size: 1rem;
+    padding: 0.6rem;
+  }
 }
